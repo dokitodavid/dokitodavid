@@ -43,14 +43,4 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-000000?style=flat&logo=tensorflow&logoColor=white)
 
----
 
-## 📊 GitHub stats
-
-<div align="center">
-
-![David's GitHub stats](https://github-stats-extended.vercel.app/api?username=dokitodavid&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=dokitodavid&layout=compact&hide_border=true)
-
-</div>
